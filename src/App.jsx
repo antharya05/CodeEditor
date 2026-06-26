@@ -26,7 +26,7 @@ const App = () => {
   const [loading, setLoading] = useState(false);
   const [response, setResponse] = useState('');
 
-  const ai = new GoogleGenAI({ apiKey: 'AIzaSyCGLpOYWIgalBgc6sFiOeSzSmcCIf3h4ao' });
+  const ai = new GoogleGenAI({ apiKey: '..' });
 
   const customStyles = {
     control: (provided) => ({
